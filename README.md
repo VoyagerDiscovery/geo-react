@@ -2,12 +2,6 @@
 
 Application web React permettant d'importer, valider, afficher et composer des géométries GeoJSON sur une carte interactive.
 
-## Démonstration
-
-Une fois GitHub Pages activé, l'application est disponible à l'adresse suivante :
-
-<https://voyagerdiscovery.github.io/geo-react/>
-
 ## Fonctionnalités
 
 - Import de fichiers `.txt`, `.json` et `.geojson` jusqu'à 5 Mo.
